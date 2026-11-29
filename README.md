@@ -77,10 +77,10 @@ The 36 projects are organized into nine engineering domains. Select a project ti
 | No. | Project |
 | :---: | :--- |
 | 01 | [Linux System Administration and Automation](./Linux%20System%20Administration%20and%20Automation/) |
-| 02 | [Git, GitHub and Advanced Version Control](./02-Git-GitHub-and-Advanced-Version-Control/) |
-| 03 | [Enterprise CI/CD with Jenkins](./03-Enterprise-CI-CD-with-Jenkins/) |
-| 04 | [Cloud CI/CD with GitHub Actions](./04-Cloud-CI-CD-with-GitHub-Actions/) |
-| 05 | [Enterprise CI/CD with Azure DevOps](./05-Enterprise-CI-CD-with-Azure-DevOps/) |
+| 02 | [Git, GitHub and Advanced Version Control](./Git%20GitHub%20and%20Advanced%20Version-Control/) |
+| 03 | [Enterprise CI/CD with Jenkins](./Enterprise%20CI%20CD%20with%20Jenkins/) |
+| 04 | [Cloud CI/CD with GitHub Actions](./Cloud%20CI%20CD%20with%20GitHub%20Actions/) |
+| 05 | [Enterprise CI/CD with Azure DevOps](./Enterprise%20CI%20CDwith%20Azure%20DevOps/) |
 
 ### Containers & Infrastructure Automation
 
